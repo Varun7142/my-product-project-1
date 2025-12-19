@@ -1,0 +1,87 @@
+.nav-margin{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.navbar-brand {
+    padding-left: 30px;
+}
+.cart-card{
+    padding:0;
+}
+nav.item{
+  margin-right: 20px;
+}
+
+.hero-session{
+    background-color: black;
+    height: 100px;
+    color: white;
+    text-align: center;
+    padding-top:    25px;
+}
+.btn-1{
+
+    background-color: red;
+    border: none;
+    outline: none;
+
+    border-radius: 70px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: 500;
+    font-size: 8px;
+
+}
+.menu-section{
+    margin-top: 100px;
+}
+.menu-big-card{
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+.card{
+    background-color:rgba(222, 224, 227,0.5) ;
+}
+.menu-small-card:hover,
+.card:hover {
+  transform: scale(1.04);
+}
+.offer-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.offer-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.offer-body {
+  padding: 20px;
+  text-align: center;
+}
+
+.offer-body h5 {
+  font-weight: 700;
+}
+
+.offer-btn {
+  background: #000;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 30px;
+  margin-top: 15px;
+}
+
+.footer{
+    background-color: rgb(32, 32, 32);
+    height:500px;
+    color: white;
+
+
+}
+
